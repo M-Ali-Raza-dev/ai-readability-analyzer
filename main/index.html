@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Readability Analyzer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Readability Analyzer</h1>
+    <p>Calculate Flesch reading ease, grade level, and reading time for any text.</p>
+  </header>
+  <div class="card">
+    <label>Text</label>
+    <textarea id="text" placeholder="paste an article, blog post, or document"></textarea>
+    <button class="btn btn-primary" id="go">Analyze</button>
+  </div>
+  <div class="card"><h2>Stats</h2><div class="stats" id="stats"></div><div class="output" id="grade" style="margin-top:14px">â€”</div></div>
+  <footer>Runs entirely in your browser. Nothing is sent anywhere.</footer>
+</div>
+<div class="toast" id="toast">Copied!</div>
+<script src="script.js"></script>
+</body>
+</html>
